@@ -1,0 +1,108 @@
+.lower-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.form-panel form,
+.batch-panel form {
+  margin-top: 25px;
+}
+
+.batch-panel form {
+  display: grid;
+  gap: 12px;
+}
+
+.form-panel label,
+.batch-panel label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.form-panel textarea,
+.form-panel input,
+.batch-panel textarea,
+.batch-panel input {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 11px;
+  outline: none;
+  color: var(--ink);
+  background: rgba(255, 255, 255, .55);
+  font-family: Manrope, sans-serif;
+  font-size: 12px;
+  text-transform: none;
+}
+
+.batch-panel input[type='file'] {
+  padding: 8px;
+  font-size: 10px;
+}
+
+.form-panel textarea:focus,
+.form-panel input:focus,
+.batch-panel textarea:focus,
+.batch-panel input:focus {
+  border-color: var(--deep-green);
+}
+
+.batch-panel textarea {
+  min-height: 112px;
+}
+
+.batch-panel .batch-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.batch-panel .batch-check,
+.batch-panel .batch-mode {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-family: Manrope, sans-serif;
+  font-size: 11px;
+  text-transform: none;
+}
+
+.batch-panel .batch-check input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--deep-green);
+}
+
+.batch-panel .batch-mode select {
+  width: auto;
+  padding: 6px 26px 6px 8px;
+  font-size: 10px;
+}
+
+/* PUBLISHING: This is intentionally commented out during local data testing.
+   Uncomment only when the date-spread control should be hidden in a published UI.
+   Do not uncomment this rule during future test-data work. */
+/* .batch-option { display: none; } */
+
+.batch-panel .button {
+  justify-self: start;
+}
+
+@media (max-width: 1050px) {
+  .lower-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .lower-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,1564 @@
+{
+  "reviews": [
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 001",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-04-24"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 002",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-04-24"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 003",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-04-25"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 004",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-04-26"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 005",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-04-26"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 006",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-04-27"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 007",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-04-28"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 008",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-04-28"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 009",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-04-29"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 010",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-04-30"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 011",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-01"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 012",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-01"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 013",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-02"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 014",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-03"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 015",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-05-03"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 016",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-04"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 017",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-05"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 018",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-05"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 019",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-06"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 020",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-05-07"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 021",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-08"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 022",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-08"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 023",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-09"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 024",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-10"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 025",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-05-10"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 026",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-11"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 027",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-12"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 028",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-12"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 029",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-13"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 030",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-05-14"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 031",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-15"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 032",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-15"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 033",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-16"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 034",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-17"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 035",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-05-17"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 036",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-18"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 037",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-19"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 038",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-20"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 039",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-20"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 040",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 041",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-22"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 042",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-22"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 043",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-23"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 044",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-24"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 045",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-05-24"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 046",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-25"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 047",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-26"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 048",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-27"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 049",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-27"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 050",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-05-28"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 051",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-29"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 052",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-05-29"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 053",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-30"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 054",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-05-31"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 055",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-05-31"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 056",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-01"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 057",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-02"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 058",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-03"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 059",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-03"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 060",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-06-04"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 061",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-05"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 062",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-05"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 063",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-06"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 064",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-07"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 065",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-06-07"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 066",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-08"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 067",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-09"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 068",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-10"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 069",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-10"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 070",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-06-11"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 071",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-12"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 072",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-12"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 073",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-13"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 074",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-14"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 075",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-06-15"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 076",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-15"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 077",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-16"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 078",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-17"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 079",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-17"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 080",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-06-18"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 081",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-19"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 082",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-19"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 083",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-20"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 084",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-21"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 085",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-06-22"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 086",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-22"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 087",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-23"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 088",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-24"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 089",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-24"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 090",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-06-25"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 091",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-26"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 092",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-26"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 093",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-27"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 094",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-06-28"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 095",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-06-29"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 096",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-29"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 097",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-06-30"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 098",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-01"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 099",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-01"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 100",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-07-02"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 101",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-03"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 102",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-03"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 103",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-04"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 104",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-05"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 105",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-07-06"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 106",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-06"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 107",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-07"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 108",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-08"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 109",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-08"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 110",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-07-09"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 111",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-10"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 112",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-11"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 113",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-11"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 114",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-12"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 115",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-07-13"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 116",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-13"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 117",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-14"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 118",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-15"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 119",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-15"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 120",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-07-16"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 121",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-17"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 122",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-18"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 123",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-18"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 124",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-19"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 125",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-07-20"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 126",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-20"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 127",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-21"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 128",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-22"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 129",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-22"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 130",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-07-23"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 131",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-24"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 132",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-25"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 133",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-25"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 134",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-26"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 135",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-07-27"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 136",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-27"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 137",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-28"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 138",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-29"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 139",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-07-29"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 140",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-07-30"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 141",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-07-31"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 142",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-01"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 143",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-01"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 144",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-02"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 145",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-08-03"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 146",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-03"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 147",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-04"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 148",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-05"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 149",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-06"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 150",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-08-06"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 151",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-07"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 152",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-08"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 153",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-08"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 154",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-09"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 155",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-08-10"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 156",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-10"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 157",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-11"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 158",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-12"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 159",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-13"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 160",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-08-13"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 161",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-14"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 162",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-15"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 163",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-15"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 164",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-16"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 165",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-08-17"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 166",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-17"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 167",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-18"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 168",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-19"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 169",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-20"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 170",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-08-20"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 171",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-21"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 172",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-22"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 173",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-22"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 174",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-23"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 175",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-08-24"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 176",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-24"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 177",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-25"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 178",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-26"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 179",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-27"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 180",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-08-27"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 181",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-28"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 182",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-08-29"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 183",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-29"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 184",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-08-30"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 185",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-08-31"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 186",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-01"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 187",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-01"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 188",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-02"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 189",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-03"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 190",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-09-03"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 191",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-04"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 192",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-05"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 193",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-05"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 194",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-06"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 195",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-09-07"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 196",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-08"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 197",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-08"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 198",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-09"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 199",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-10"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 200",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-09-10"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 201",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-11"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 202",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-12"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 203",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-12"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 204",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-13"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 205",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-09-14"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 206",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-15"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 207",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-15"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 208",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-16"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 209",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-17"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 210",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-09-17"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 211",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-18"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 212",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-19"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 213",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-19"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 214",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-20"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 215",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-09-21"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 216",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-22"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 217",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-22"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 218",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-23"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 219",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-24"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 220",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-09-24"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 221",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-25"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 222",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-26"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 223",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-27"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 224",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-27"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 225",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-09-28"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 226",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-29"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 227",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-09-29"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 228",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-09-30"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 229",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-01"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 230",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-10-01"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 231",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-02"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 232",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-03"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 233",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-04"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 234",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-04"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 235",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-10-05"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 236",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-06"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 237",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-06"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 238",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-07"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 239",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-08"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 240",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-10-08"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 241",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-09"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 242",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 243",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-11"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 244",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-11"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 245",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-10-12"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 246",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-13"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 247",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-13"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 248",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-14"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 249",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-15"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 250",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-10-15"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 251",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-16"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 252",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-17"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 253",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-18"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 254",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-18"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 255",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-10-19"
+    },
+    {
+      "raw_text": "This product works perfectly and I will order again. Sample 256",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-20"
+    },
+    {
+      "raw_text": "Na correct purchase, everything sweet me well. Sample 257",
+      "source": "balanced_large",
+      "star_rating": 5,
+      "reviewed_at": "2026-10-20"
+    },
+    {
+      "raw_text": "The product arrived broken and support ignored my messages. Sample 258",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-21"
+    },
+    {
+      "raw_text": "Wahala full ground, dem never send my package. Sample 259",
+      "source": "balanced_large",
+      "star_rating": 1,
+      "reviewed_at": "2026-10-22"
+    },
+    {
+      "raw_text": "The product is okay for basic use. Sample 260",
+      "source": "balanced_large",
+      "star_rating": 3,
+      "reviewed_at": "2026-10-23"
+    }
+  ]
+}
