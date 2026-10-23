@@ -1,0 +1,85 @@
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ink: #edf2eb;
+    --muted: #9da99e;
+    --paper: #101713;
+    --line: #344139;
+    --deep-green: #8fcf70;
+    --green: #b7e86c;
+    --coral: #f18473;
+    --blue: #8ebbd3;
+  }
+
+  body {
+    background: var(--paper);
+  }
+
+  .app-shell {
+    background: radial-gradient(circle at 84% 9%, rgba(143, 207, 112, .12), transparent 24rem), var(--paper);
+  }
+
+  .metric-card,
+  .panel,
+  select,
+  .form-panel textarea,
+  .form-panel input,
+  .batch-panel textarea,
+  .batch-panel input,
+  .modal-form input {
+    background: rgba(29, 42, 34, .72);
+  }
+
+  .metric-card.metric-dark {
+    color: #f4f8f2;
+    border-color: #26372b;
+    background: #19271f;
+  }
+
+  .sentiment-panel {
+    background: #1b2a20;
+    border-color: #3b5140;
+  }
+
+  .donut {
+    background: conic-gradient(var(--deep-green) 0 var(--positive), var(--coral) var(--positive) calc(var(--positive) + 80deg), #566258 calc(var(--positive) + 80deg) 360deg);
+  }
+
+  .donut::before {
+    background: #1b2a20;
+  }
+
+  .forecast-track {
+    background: #34453a;
+  }
+
+  .notice {
+    color: #c7d8c8;
+    background: #1c3023;
+  }
+
+  .notice.error {
+    color: #ffc0b5;
+    background: #3a211f;
+  }
+
+  .modal-backdrop {
+    background: rgba(0, 0, 0, .66);
+  }
+
+  .admin-modal {
+    background: #162119;
+    border-color: var(--line);
+  }
+
+  .chart,
+  .forecast-chart {
+    background-color: transparent;
+  }
+
+  .button-quiet,
+  .modal-close {
+    color: var(--ink);
+    border-color: var(--line);
+  }
+}
