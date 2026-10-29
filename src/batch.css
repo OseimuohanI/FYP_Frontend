@@ -106,3 +106,8 @@
     grid-template-columns: 1fr;
   }
 }
+.scoring-notice { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-top:12px; }
+.scoring-notice strong { font:600 13px Manrope,sans-serif; color:var(--ink); }
+.scoring-notice p { margin:8px 0 0; line-height:1.6; }
+.scoring-notice button { white-space:nowrap; }
+@media(max-width:560px){.scoring-notice{align-items:flex-start;flex-direction:column}}

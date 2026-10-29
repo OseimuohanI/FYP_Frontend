@@ -2,7 +2,7 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parents[1] / 'samples'
 START = date(2026, 4, 24)
 
 POSITIVE = [
@@ -29,6 +29,7 @@ NEUTRAL = [
 
 
 def build_profile(name, templates, distribution):
+    ROOT.mkdir(parents=True, exist_ok=True)
     reviews = []
     for index in range(260):
         template_index = distribution(index)
@@ -62,7 +63,12 @@ def balanced(index):
     return index % 5
 
 
-build_profile('positive-heavy', POSITIVE + NEGATIVE[:1] + NEUTRAL[:1], mostly_positive)
-build_profile('negative-heavy', NEGATIVE + POSITIVE[:1] + NEUTRAL[:1], mostly_negative)
-build_profile('neutral-heavy', NEUTRAL + POSITIVE[:1] + NEGATIVE[:1], mostly_neutral)
-build_profile('balanced', POSITIVE[:2] + NEGATIVE[:2] + NEUTRAL[:1], balanced)
+def main():
+    build_profile('positive-heavy', POSITIVE + NEGATIVE[:1] + NEUTRAL[:1], mostly_positive)
+    build_profile('negative-heavy', NEGATIVE + POSITIVE[:1] + NEUTRAL[:1], mostly_negative)
+    build_profile('neutral-heavy', NEUTRAL + POSITIVE[:1] + NEGATIVE[:1], mostly_neutral)
+    build_profile('balanced', POSITIVE[:2] + NEGATIVE[:2] + NEUTRAL[:1], balanced)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,22 +1,29 @@
-# Pulseboard frontend mockup
+# Pulseboard business frontend
 
-This is a vanilla HTML, CSS, and JavaScript mockup. It has no npm or build step.
+Vanilla HTML, CSS and JavaScript; no npm or build step is required.
 
-## Run it
+From the project root, start the full local app with:
 
-1. Make sure Herd is running and the Laravel site is available at `http://Backend.test`.
-2. Open `Frontend/index.html` directly in your browser.
+```sh
+.venv/bin/python scripts/dev.py
+```
 
-The frontend calls `http://Backend.test/api` by default. Local CORS support is configured in `Backend/config/cors.php`. To use another API URL, change `window.PULSEBOARD_API_BASE` before `src/main.js` in `index.html`.
+Open http://127.0.0.1:8080, choose **Use demo account**, then **Sign in**. The research workspace combines the 201-review itel and 1,532-review Nivea cases for demonstration. Their common seller has not been established.
 
-When there are no businesses, choose **Create a business** in the business selector. The admin modal accepts the fallback credentials `admin` / `admin`, then creates the business through the protected admin API.
+Forecasts appear automatically: there is no model picker or backtest action. **Refresh forecast** is optional; new data triggers a refit. Recent historical error is shown with its selection limitation.
 
-For a quick Pidgin test, choose the batch file [sample-batch-pidgin.json](sample-batch-pidgin.json) in the import panel after selecting a business.
+The business **Overview** combines review-weighted metrics, historical charts and a business feedback outlook. **Products** opens individual dashboards with their own reviews, imports, forecasts and Jumia tracking settings. Register a separate business to try imports without changing the research cases. Imports require a product, retain original dates and stars, and skip repeated source IDs within that product. Synthetic fixtures in [samples](samples) are intended for testing.
 
-For a larger mixed-language run, choose [sample-batch-260-mixed.json](sample-batch-260-mixed.json). It contains 260 English, Nigerian Pidgin, and mixed-language records with short, medium, and long text samples.
+Authentication is required for business data. Business owners sign in by email. Administrators have a separate [admin sign-in](admin.html) using their username; the old default `admin` / `admin` works only from loopback in the local backend environment, and cannot override a stored admin password. Automatic collection runs through the backend worker and starts disabled for the research products. The dashboard checks for completed worker updates every 30 seconds when a product has tracking enabled.
 
-Large dated sentiment profiles are available: [positive-heavy](sample-batch-positive-heavy-260.json), [negative-heavy](sample-batch-negative-heavy-260.json), [neutral-heavy](sample-batch-neutral-heavy-260.json), and [balanced](sample-batch-balanced-260.json). Each contains 260 English/Pidgin reviews dated across April 24 to October 23, 2026.
+The launcher supplies its local API address. For Herd, `config.js` defaults to `http://Backend.test/api`; set `window.PULSEBOARD_API_BASE` before loading `src/main.js` to override it.
 
-The fixtures can be regenerated with [generate-batch-fixtures.py](generate-batch-fixtures.py).
+See the [testing guide](../docs/TESTING_THE_APP.md) for setup and [business workspace guide](../docs/BUSINESS_WORKSPACES.md) for authentication, data migration and monitoring details. Forecasts describe review activity and customer ratings; sales and profit require later data.
 
-The batch panel spreads records without `reviewed_at` across the previous 12 weeks by default, so the weekly trend chart has multiple periods. Use **Evenly** for repeatable test data or **Randomly** for a less uniform distribution. Uncheck that option when you want undated records to use the current date.
+## Updating frontend assets
+
+The launcher refreshes content hashes on local CSS/JS links in both HTML entry pages. Browsers then request the matching asset revision rather than combining new JavaScript with cached old chart styles. If editing files while the launcher remains running, run `python3 Frontend/scripts/version_assets.py` from the project root, then reload the browser normally. Existing login sessions are retained.
+
+## From a graph to its reviews
+
+Click or tap a historical point to open weekly reviews, or focus the chart, inspect with arrow keys and press Enter. Sentiment opens only the original scored reviews contributing to that point, with lowest scores first; rating opens original star-rated reviews. Business points include all products, and product points keep their product selected. The review page shows the Lagos calendar week, product names, original text/stars and compound scores. Product/sentiment filters, pagination and reloads preserve the period in the URL. Forecast bars remain estimate tooltips.
