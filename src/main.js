@@ -6,6 +6,7 @@ const state = {
   view: 'overview', detail: null, subject: null, loading: false, busy: false, notice: '', error: '',
   activityVersion:null, activityChecking:false, drafts: {}, authMode: 'login', modal: false, outlook: null, outlookTarget: 'review_count',
   outlookBusy: false, outlookError: '', historyMetric: 'review_volume', historyRange: 26,
+  commercial: null, commercialBusy: false, commercialError: '',
   batchProgress: '', reviews: null, reviewLabel: '', reviewPage: 1, weekContext: null,
   today: new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Lagos',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()),
 };
@@ -27,14 +28,14 @@ async function api(path, options={}) {
 }
 function clearSession() {
   ++loadSequence; localStorage.removeItem(TOKEN_KEY);
-  Object.assign(state,{token:null,user:null,business:null,products:[],product:null,detail:null,subject:null,outlook:null,reviews:null,busy:false,loading:false,modal:false,drafts:{},weekContext:null,notice:'',error:'',authMode:'login'});
+  Object.assign(state,{token:null,user:null,business:null,products:[],product:null,detail:null,subject:null,outlook:null,commercial:null,commercialBusy:false,commercialError:'',reviews:null,busy:false,loading:false,modal:false,drafts:{},weekContext:null,notice:'',error:'',authMode:'login'});
   render();
 }
 function authView() {
   const register=state.authMode==='register';
   return `<div class="account-screen"><section class="account-story"><a class="brand" href="#/overview"><span class="brand-mark">${icon('pulse')}</span>pulseboard</a><p class="eyebrow">Customer feedback, connected</p><h1>One business.<br />Every product.<br /><em>A clearer outlook.</em></h1><p>Understand what customers are saying, follow your product trends, and check what the next few weeks may hold.</p><div class="account-story-foot">Sentiment analysis for Nigerian online businesses</div></section><main class="account-form"><div class="account-utility"><a class="brand" href="#/overview"><span class="brand-mark">${icon('pulse')}</span>pulseboard</a>${window.PulseUI.themeButton()}</div><p class="eyebrow">Your business workspace</p><h2>${register?'Create your account':'Welcome back'}</h2><p>${register?'Set up your business, then add your products.':'Sign in to your products, reviews and forecasts.'}</p>
     <form id="auth-form">${register?'<label>Your name<input name="name" autocomplete="name" required maxlength="120" /></label><label>Business name<input name="business_name" required maxlength="160" /></label>':''}<label>Email<input name="email" type="email" autocomplete="email" required /></label><label>Password<input name="password" type="password" autocomplete="${register?'new-password':'current-password'}" minlength="${register?10:1}" required /></label>${register?'<label>Confirm password<input name="password_confirmation" type="password" autocomplete="new-password" required /></label>':''}<button class="button button-primary" ${state.busy?'disabled':''}>${state.busy?'Please wait…':register?'Create business account':'Sign in'} <span>→</span></button><p id="auth-message" class="form-message" role="alert">${esc(state.error)}</p></form>
-    <p class="account-switch">${register?'Already have an account?':'New to Pulseboard?'} <button id="switch-auth" type="button">${register?'Sign in':'Create an account'}</button></p>${!register?'<div class="demo-access"><strong>Explore the research demo</strong><p>Two public product collections, kept separate inside one sample workspace.</p><button id="fill-demo" class="button button-quiet">Use demo account</button></div>':''}<p class="account-switch"><a href="admin.html">Administrator sign-in ↗</a></p></main></div>`;
+    <p class="account-switch">${register?'Already have an account?':'New to Pulseboard?'} <button id="switch-auth" type="button">${register?'Sign in':'Create an account'}</button></p>${!register?'<div class="demo-access"><strong>Explore the research demo</strong><p>Two public product collections, kept separate inside one sample workspace.</p><button id="fill-demo" class="button button-quiet">Use demo account</button><button id="fill-commerce-demo" type="button" class="button button-quiet">Use sales research demo</button></div>':''}<p class="account-switch"><a href="admin.html">Administrator sign-in ↗</a></p></main></div>`;
 }
 function utilityBar() {
   return `<header class="utility-bar"><a class="brand" href="#/overview"><span class="brand-mark">${icon('pulse')}</span><span>pulseboard</span></a>${window.PulseUI.navigationButton()}<div class="utility-context">${esc(state.business.name)}</div><div class="utility-actions">${window.PulseUI.themeButton()}<div class="utility-user"><span>${esc(state.user.name)}</span><span class="user-avatar">${esc(state.user.name.slice(0,1).toUpperCase())}</span></div><button id="logout" class="utility-signout" title="Sign out" aria-label="Sign out">${icon('logout')}</button></div></header>`;
@@ -108,8 +109,8 @@ function reviewsPanel() {
   return `<section class="panel reviews-panel"><div class="panel-heading"><div><p class="eyebrow">Customer feedback</p><h2>${weekly?'Reviews for this period':'Product reviews'}</h2></div><div class="review-filters">${weekly?`<label>Product<select id="period-product-filter" ${state.loading?'disabled':''}><option value="">All products</option>${state.products.map(p=>`<option value="${p.id}" ${String(p.id)===context.product?'selected':''}>${esc(p.name)}</option>`).join('')}</select></label>`:''}<label>${weekly?'Sentiment':'Filter'}<select id="review-filter" ${state.loading?'disabled':''}>${[['','All sentiment'],['positive','Positive'],['neutral','Neutral'],['negative','Negative']].map(([v,t])=>`<option value="${v}" ${state.reviewLabel===v?'selected':''}>${t}</option>`).join('')}</select></label></div></div><div class="review-list">${rows.length?rows.map(r=>`<article class="review-item">${weekly?`<div class="review-product">${r.product?`<a href="${weekReviewHref(context.week,context.metric,r.product.id,'product',state.reviewLabel)}">${esc(r.product.name)} ↗</a>`:'Unassigned product'}</div>`:''}<div><span class="sentiment-pill ${esc(r.sentiment_result?.label||'pending')}">${esc(r.sentiment_result?.label||'awaiting scoring')}</span><span>${r.star_rating?`${r.star_rating} / 5 stars`:'No star rating'} · ${dateLabel(r.reviewed_at)}</span></div><p>${esc(r.raw_text)}</p>${weekly&&r.sentiment_result?`<small class="review-compound">Compound score: ${number(r.sentiment_result.compound_score,4)}</small>`:''}</article>`).join(''):`<div class="empty-state">${state.loading?'Loading reviews…':weekly?'No matching reviews in this period. Missing collection coverage does not mean zero customer activity.':'No reviews in this selection.'}</div>`}</div><div class="review-pagination"><span>${result?.total||0} reviews · page ${result?.current_page||1} of ${result?.last_page||1}</span><div><button id="reviews-prev" class="button button-quiet" ${state.loading||!result||result.current_page<=1?'disabled':''}>Previous</button><button id="reviews-next" class="button button-quiet" ${state.loading||!result||result.current_page>=result.last_page?'disabled':''}>Next</button></div></div></section>`;
 }
 function openWeekReviews(point) {
-  if(state.busy||!point.weekStart)return;
-  location.hash=weekReviewHref(point.weekStart,state.historyMetric,state.product?.id||'',state.product?'product':'business');
+  if(state.busy||point.forecast||!point.weekStart)return;
+  location.hash=weekReviewHref(point.weekStart,point.metric||state.historyMetric,state.product?.id||'',state.product?'product':'business');
 }
 function changeWeekFilters(changes={}) {
   const context=state.weekContext;
@@ -124,7 +125,7 @@ function saveDraft() {
   const owner=document.querySelector('.workspace-main[data-product-id]');
   if(!owner?.dataset.productId || Number(owner.dataset.owner)!==state.user.id)return;
   const draft={};
-  for(const id of ['review-form','batch-form','tracking-form','coverage-form']){
+  for(const id of ['review-form','batch-form','tracking-form','coverage-form','commercial-import-form']){
     const form=document.querySelector('#'+id);if(!form)continue;
     draft[id]={};for(const field of form.querySelectorAll('input:not([type=file]),textarea,select')){
       const key=field.name||field.id;if(key)draft[id][key]=field.type==='checkbox'?field.checked:field.value;
@@ -149,13 +150,14 @@ function render() {
   const title=isProduct?state.product?.name||'Product dashboard':state.view==='products'?'Your products':isWeekly?'Weekly reviews':'Business overview';
   app.innerHTML=`${utilityBar()}<div class="workspace-shell">${sidebar()}<div class="workspace-content"><header class="workspace-topbar"><div><p class="eyebrow">${isProduct?`<a href="#/products">Products</a> / Product dashboard`:isWeekly?'Customer feedback / Weekly reviews':'Your customer signal workspace'}</p><h1>${esc(title)}</h1><p class="header-description">${description}</p></div></header><main class="workspace-main" data-product-id="${state.product?.id||''}" data-owner="${state.user.id}">${state.notice?`<div class="notice" role="status">${esc(state.notice)}</div>`:''}${state.error?`<div class="notice error" role="alert">${esc(state.error)}</div>`:''}${state.loading?'<div class="notice">Loading your workspace…</div>':''}
   ${pending&&!isWeekly?`<div class="notice scoring-notice"><div><strong>${pending} saved reviews await scoring.</strong><p data-progress>${esc(state.batchProgress|| (isProduct?'Resume to continue without importing again.':'Open a product to resume its pending reviews.'))}</p></div>${isProduct?'<button id="resume-scoring" class="button button-quiet">Resume scoring</button>':'<a href="#/products">View products ↗</a>'}</div>`:''}
-  ${isWeekly?`${weeklyIntro()}${reviewsPanel()}`:state.view==='products'?`<p class="workspace-lede">Each product has its own reviews, imports, tracking and forecasts.</p>${productCards()}`:`${metrics(state.detail?.summary)}${historyChart()}${window.PulseOutlook.render(state)}${isProduct?(state.product?`${importPanel()}${coveragePanel()}${trackingPanel()}${reviewsPanel()}`:''):`<section class="workspace-products"><div class="panel-heading"><div><p class="eyebrow">Across your business</p><h2>Product performance</h2></div><a href="#/products">View all products ↗</a></div>${productCards()}</section>`}`}
+  ${isWeekly?`${weeklyIntro()}${reviewsPanel()}`:state.view==='products'?`<p class="workspace-lede">Each product has its own reviews, imports, tracking and forecasts.</p>${productCards()}`:`${metrics(state.detail?.summary)}${window.PulseCommercial.render(state)}${historyChart()}${window.PulseOutlook.render(state)}${isProduct?(state.product?`${importPanel()}${coveragePanel()}${trackingPanel()}${reviewsPanel()}`:''):`<section class="workspace-products"><div class="panel-heading"><div><p class="eyebrow">Across your business</p><h2>Product performance</h2></div><a href="#/products">View all products ↗</a></div>${productCards()}</section>`}`}
   </main><footer class="workspace-footer">Pulseboard · Feedback forecasts describe reviews and ratings. ${state.business.demo_key?'Research demo: public product cases; seller attribution is not established.':''}</footer></div>${state.modal?productModal():''}</div>`;
   bindWorkspace(); restoreDraft(); lockControls();
 }
 function bindAuth() {
   document.querySelector('#switch-auth')?.addEventListener('click',()=>{state.authMode=state.authMode==='login'?'register':'login';state.error='';render();});
   document.querySelector('#fill-demo')?.addEventListener('click',()=>{const form=document.querySelector('#auth-form');form.elements.email.value='demo@pulseboard.test';form.elements.password.value='PulseboardDemo!2026';});
+  document.querySelector('#fill-commerce-demo')?.addEventListener('click',()=>{const form=document.querySelector('#auth-form');form.elements.email.value='commerce@pulseboard.test';form.elements.password.value='PulseboardDemo!2026';});
   document.querySelector('#auth-form')?.addEventListener('submit',async event=>{
     event.preventDefault(); const values=Object.fromEntries(new FormData(event.currentTarget));state.busy=true;state.error='';const button=event.currentTarget.querySelector('button');button.disabled=true;
     try { const result=await api('/auth/'+(state.authMode==='register'?'register':'login'),{method:'POST',body:JSON.stringify(values)});state.token=result.token;localStorage.setItem(TOKEN_KEY,result.token);state.user=result.user;state.business=result.business;history.replaceState(null,'','#/overview');await loadView(); }
@@ -163,13 +165,14 @@ function bindAuth() {
   });
 }
 function bindWorkspace() {
-  window.PulseCharts.bind({onSelectWeek:openWeekReviews});
+  window.PulseCharts.bind({onSelectWeek:point=>{if(!point.forecast)openWeekReviews(point);}});
   document.querySelector('#logout')?.addEventListener('click',async()=>{if(state.busy)return;try{await api('/auth/logout',{method:'POST'});}finally{clearSession();}});
   document.querySelectorAll('[data-add-product]').forEach(b=>b.addEventListener('click',()=>{state.modal=true;render();}));
   document.querySelector('#close-product-modal')?.addEventListener('click',()=>{state.modal=false;render();});
   document.querySelector('#product-create-form')?.addEventListener('submit',createProduct);
   document.querySelector('#history-range')?.addEventListener('change',e=>{state.historyRange=Number(e.target.value);render();});
   document.querySelectorAll('[data-history]').forEach(b=>b.addEventListener('click',()=>{state.historyMetric=b.dataset.history;render();}));
+  bindCommercial();
   document.querySelector('#refresh-outlook')?.addEventListener('click',()=>refreshAutomaticForecast(true));
   document.querySelector('#coverage-form')?.addEventListener('submit',saveCoverage);
   document.querySelectorAll('[data-outlook-target]').forEach(b=>b.addEventListener('click',()=>{state.outlookTarget=b.dataset.outlookTarget;render();}));
@@ -187,8 +190,8 @@ function bindWorkspace() {
 }
 function lockControls() {
   if(!state.user)return;
-  const locked=state.busy||state.loading||state.outlookBusy;
-  document.querySelectorAll('[data-add-product],#logout,#batch-form button,#batch-form input,#review-form button,#resume-scoring,#tracking-form button,#tracking-form input,#tracking-form select,#refresh-outlook,#coverage-form button,#coverage-form input').forEach(c=>{c.disabled=locked;});
+  const locked=state.busy||state.loading||state.outlookBusy||state.commercialBusy;
+  document.querySelectorAll('[data-add-product],#logout,#batch-form button,#batch-form input,#review-form button,#resume-scoring,#tracking-form button,#tracking-form input,#tracking-form select,#refresh-outlook,#coverage-form button,#coverage-form input,#refresh-commercial,#commercial-import-form input,#commercial-import-form textarea,#commercial-import-form button').forEach(c=>{c.disabled=locked;});
 }
 function route() {
   const [path,query='']=location.hash.split('?'), params=new URLSearchParams(query);
@@ -209,7 +212,7 @@ async function loadReviews() {
 }
 async function loadView(notice='', preserveScroll=false) {
   const previousScroll=window.scrollY;
-  if(!state.user)return;const sequence=++loadSequence,token=state.token,current=route();state.loading=true;state.notice=notice;state.error='';state.modal=false;state.view=current.view;state.weekContext=current.view==='reviews'?current:null;state.reviewLabel=current.view==='reviews'?current.label:'';state.reviewPage=current.view==='reviews'?current.page:1;state.product=null;state.detail=null;state.subject=null;state.outlook=null;state.outlookBusy=false;state.outlookError='';state.reviews=null;state.batchProgress='';render();if(!preserveScroll)window.scrollTo(0,0);
+  if(!state.user)return;const sequence=++loadSequence,token=state.token,current=route();state.loading=true;state.notice=notice;state.error='';state.modal=false;state.view=current.view;state.weekContext=current.view==='reviews'?current:null;state.reviewLabel=current.view==='reviews'?current.label:'';state.reviewPage=current.view==='reviews'?current.page:1;state.product=null;state.detail=null;state.subject=null;state.outlook=null;state.outlookBusy=false;state.outlookError='';state.commercial=null;state.commercialBusy=false;state.commercialError='';state.reviews=null;state.batchProgress='';render();if(!preserveScroll)window.scrollTo(0,0);
   try {
     const overview=await api(`/businesses/${state.business.id}`); if(sequence!==loadSequence||token!==state.token)return;
     state.business=overview.business;state.products=overview.products;state.activityVersion=overview.activity_version;
@@ -218,7 +221,7 @@ async function loadView(notice='', preserveScroll=false) {
     if(sequence!==loadSequence||token!==state.token)return;
     state.detail=detail;state.product=detail.product||null;state.subject=state.product||state.business;state.outlook=detail.outlook?.model==='auto'?detail.outlook:null;
     if(state.product){state.reviewPage=1;state.reviewLabel='';await loadReviews();}
-    if(sequence===loadSequence&&!['products','reviews'].includes(current.view)){state.loading=false;render();await refreshAutomaticForecast(false);}
+    if(sequence===loadSequence&&!['products','reviews'].includes(current.view)){state.loading=false;render();await refreshAutomaticForecast(false);await refreshCommercialForecast(false);}
   } catch(error){if(sequence===loadSequence)state.error=error.message;}
   finally{if(sequence===loadSequence){state.loading=false;render();if(preserveScroll)window.scrollTo(0,previousScroll);}}
 }
@@ -240,6 +243,40 @@ async function saveCoverage(event) {
   try{await api(`/products/${state.product.id}`,{method:'PATCH',body:JSON.stringify({reviews_collected_at:form.get('reviews_collected_at')||null,review_history_complete:form.has('review_history_complete')})});delete state.drafts[state.product.id];await loadView('Collection details saved. Forecast updated.');}
   catch(error){document.querySelector('#coverage-message').textContent=error.message;}
   finally{state.busy=false;lockControls();}
+}
+async function refreshCommercialForecast(force=false) {
+  if(!state.subject||state.commercialBusy)return;
+  const sequence=loadSequence,token=state.token,path=state.product?`/products/${state.product.id}`:`/businesses/${state.business.id}`;
+  state.commercialBusy=true;state.commercialError='';render();
+  try{
+    const result=await api(path+'/commercial/generate',{method:'POST',body:JSON.stringify({refresh:force})});
+    if(sequence===loadSequence&&token===state.token)state.commercial=result;
+  }catch(error){if(sequence===loadSequence&&token===state.token)state.commercialError=error.message;}
+  finally{if(sequence===loadSequence&&token===state.token){state.commercialBusy=false;render();}}
+}
+function bindCommercial() {
+  document.querySelector('#refresh-commercial')?.addEventListener('click',()=>refreshCommercialForecast(true));
+  document.querySelector('#commercial-file')?.addEventListener('change',async event=>{
+    const file=event.target.files[0];if(!file)return;
+    if(file.size>2_000_000){document.querySelector('#commercial-import-message').textContent='Sales files must be smaller than 2 MB.';return;}
+    document.querySelector('#commercial-json').value=await file.text();
+  });
+  document.querySelector('#commercial-template')?.addEventListener('click',()=>{
+    const template={currency:'NGN',frequency:'weekly',target:'approved_merchandise_value',source:'Replace with your order ledger export',records:[{period_start:'2026-10-05',merchandise_value:'125000.00',order_count:18}]};
+    const url=URL.createObjectURL(new Blob([JSON.stringify(template,null,2)],{type:'application/json'}));
+    const a=document.createElement('a');a.href=url;a.download='weekly-sales-template.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+  document.querySelector('#commercial-import-form')?.addEventListener('submit',async event=>{
+    event.preventDefault();if(state.busy||!state.product)return;
+    const productId=state.product.id,sequence=loadSequence,token=state.token;
+    state.busy=true;lockControls();
+    try{
+      const payload=JSON.parse(document.querySelector('#commercial-json').value);
+      const result=await api(`/products/${productId}/commercial/import`,{method:'POST',body:JSON.stringify(payload)});
+      if(sequence===loadSequence&&token===state.token){delete state.drafts[productId];document.querySelector('#commercial-import-form')?.reset();await loadView(`${result.created} sales weeks imported; ${result.duplicates_skipped} unchanged weeks skipped.`);}
+    }catch(error){const message=document.querySelector('#commercial-import-message');if(message)message.textContent=error instanceof SyntaxError?'Enter a valid JSON sales export.':error.message;}
+    finally{state.busy=false;lockControls();}
+  });
 }
 function progress(text) {state.batchProgress=text;document.querySelectorAll('[data-progress]').forEach(e=>{e.textContent=text;});}
 async function scoreSaved(productId) {
